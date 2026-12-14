@@ -1592,3 +1592,409 @@ button:disabled {
 .btn-back:hover {
   background: #e7e4ff;
 }
+
+/* =========================================
+   REVIEW JAWABAN TEST
+========================================= */
+
+.review-jawaban {
+  margin-top: 30px;
+  text-align: left;
+}
+
+.review-jawaban h2 {
+  font-size: 21px;
+  margin-bottom: 6px;
+}
+
+.review-description {
+  color: #777;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.review-soal {
+  background: #ffffff;
+  border: 1px solid #e5e6eb;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 15px;
+}
+
+.review-soal h3 {
+  color: #5c33f6;
+  font-size: 15px;
+  margin-bottom: 12px;
+}
+
+.review-pertanyaan {
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.6;
+  margin-bottom: 18px;
+}
+
+.review-detail {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 12px 14px;
+  border-radius: 8px;
+  margin-top: 10px;
+  font-size: 13px;
+}
+
+.jawaban-salah {
+  background: #fff1f0;
+  color: #c62828;
+  border: 1px solid #ffc9c5;
+}
+
+.jawaban-benar {
+  background: #edfff6;
+  color: #18794e;
+  border: 1px solid #9de2be;
+}
+
+.review-benar-semua {
+  background: #edfff6;
+  border: 1px solid #9de2be;
+  color: #18794e;
+  border-radius: 10px;
+  padding: 18px;
+  text-align: center;
+}
+
+.review-benar-semua p {
+  margin-top: 5px;
+  font-size: 14px;
+}
+
+/* =========================================================
+   REVIEW JAWABAN PESERTA
+========================================================= */
+
+.review-jawaban {
+  margin-top: 30px;
+  text-align: left;
+}
+
+.review-header {
+  margin-bottom: 20px;
+}
+
+.review-header h2 {
+  font-size: 21px;
+  margin-bottom: 7px;
+  color: #222;
+}
+
+.review-header p {
+  color: #777;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* =========================================================
+   CARD REVIEW SOAL
+========================================================= */
+
+.review-soal {
+  background: #ffffff;
+  border: 1px solid #e5e6eb;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 18px;
+  transition: box-shadow 0.2s ease;
+}
+
+.review-soal:hover {
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.04);
+}
+
+/* =========================================================
+   HEADER REVIEW SOAL
+========================================================= */
+
+.review-soal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.review-soal-header h3 {
+  color: #5c33f6;
+  font-size: 15px;
+  margin: 0;
+}
+
+.review-status {
+  background: #fff1f0;
+  color: #c62828;
+  border: 1px solid #ffc9c5;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* =========================================================
+   PERTANYAAN
+========================================================= */
+
+.review-pertanyaan {
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.7;
+  color: #222;
+  margin-bottom: 20px;
+}
+
+/* =========================================================
+   PILIHAN JAWABAN
+========================================================= */
+
+.review-pilihan {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.review-pilihan-title {
+  font-size: 13px;
+  color: #555;
+  margin-bottom: 3px;
+}
+
+.review-pilihan-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  border: 1px solid #e5e6eb;
+  border-radius: 9px;
+  background: #ffffff;
+  min-height: 48px;
+}
+
+.review-huruf {
+  width: 30px;
+  height: 30px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #f1efff;
+  color: #5c33f6;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.review-isi {
+  flex: 1;
+  color: #444;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+/* =========================================================
+   PILIHAN YANG BENAR
+========================================================= */
+
+.review-pilihan-item.pilihan-benar {
+  background: #edfff6;
+  border-color: #9de2be;
+}
+
+.pilihan-benar .review-huruf {
+  background: #d4f5e3;
+  color: #18794e;
+}
+
+.review-label-benar {
+  color: #18794e;
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+/* =========================================================
+   PILIHAN YANG SALAH
+========================================================= */
+
+.review-pilihan-item.pilihan-salah {
+  background: #fff1f0;
+  border-color: #ffc9c5;
+}
+
+.pilihan-salah .review-huruf {
+  background: #ffe0dd;
+  color: #c62828;
+}
+
+.review-label-salah {
+  color: #c62828;
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+/* =========================================================
+   KETERANGAN JAWABAN
+========================================================= */
+
+.review-keterangan {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.review-jawaban-box {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  padding: 13px;
+  border-radius: 9px;
+  min-width: 0;
+}
+
+.review-jawaban-box span {
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.review-jawaban-box strong {
+  font-size: 13px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.jawaban-user {
+  background: #fff1f0;
+  border: 1px solid #ffc9c5;
+  color: #c62828;
+}
+
+.jawaban-kunci {
+  background: #edfff6;
+  border: 1px solid #9de2be;
+  color: #18794e;
+}
+
+/* =========================================================
+   SEMUA JAWABAN BENAR
+========================================================= */
+
+.review-semua-benar {
+  padding: 25px 18px;
+  background: #edfff6;
+  border: 1px solid #9de2be;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.review-icon-benar {
+  width: 45px;
+  height: 45px;
+  margin: 0 auto 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #d4f5e3;
+  color: #18794e;
+  border-radius: 50%;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.review-semua-benar h3 {
+  color: #18794e;
+  font-size: 16px;
+  margin-bottom: 7px;
+}
+
+.review-semua-benar p {
+  color: #438765;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* =========================================================
+   RESPONSIVE REVIEW JAWABAN
+========================================================= */
+
+@media (max-width: 600px) {
+  .review-soal {
+    padding: 15px;
+  }
+
+  .review-soal-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .review-keterangan {
+    grid-template-columns: 1fr;
+  }
+
+  .review-pilihan-item {
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+
+  .review-label-benar,
+  .review-label-salah {
+    margin-left: 42px;
+  }
+}
+
+/* =========================================================
+   REVIEW PAGE HEADER
+========================================================= */
+
+.review-page-header {
+  text-align: left;
+  margin-bottom: 25px;
+}
+
+.review-page-header h1 {
+  font-size: 24px;
+  color: #222;
+  margin-bottom: 10px;
+}
+
+.review-page-header h3 {
+  color: #5c33f6;
+  font-size: 17px;
+  margin: 5px 0 10px;
+}
+
+.review-page-header p {
+  color: #777;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.review-page-header .review-description {
+  margin-top: 12px;
+  margin-bottom: 0;
+}
+
+/* =========================================================
+   REVIEW PAGE RESPONSIVE
+========================================================= */
+
+@media (max-width: 600px) {
+  .review-page-header h1 {
+    font-size: 21px;
+  }
+
+  .review-page-header h3 {
+    font-size: 15px;
+  }
+}

@@ -10,7 +10,7 @@ if (
     exit;
 }
 
-$active_page = "home";
+$nama_user = $_SESSION["username"] ?? "Pengguna";
 
 ?>
 
@@ -77,17 +77,17 @@ $active_page = "home";
             <div class="welcome-text">
 
                 <h1>
-                    Selamat datang di FloTest!
-                </h1>
+                    Welcome to Dashboard,
+                    <?= htmlspecialchars($nama_user, ENT_QUOTES, "UTF-8") ?>! 👋
+                 </h1>
 
-                <p>
-                    Belajar dan uji kemampuanmu
-                    <br>
-                    dengan test online.
-                </p>
+                     <p>
+                        Senang melihatmu kembali di FloTest.
+                        <br>
+                        Yuk, lanjutkan kegiatan belajarmu hari ini!
+                    </p>
 
             </div>
-
         </section>
 
 
